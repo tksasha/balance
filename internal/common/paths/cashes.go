@@ -28,7 +28,7 @@ func EditCash(params params.Params, id int) string {
 		RawQuery: params.String(),
 	}
 
-	return path.JoinPath(strconv.Itoa(id), "edit").String()
+	return path.JoinPath(strconv.Itoa(id), "edit").String() // #nosec G125 -- id is int
 }
 
 func UpdateCash(params params.Params, id int) string {
@@ -37,5 +37,5 @@ func UpdateCash(params params.Params, id int) string {
 		RawQuery: params.String(),
 	}
 
-	return path.JoinPath(strconv.Itoa(id)).String()
+	return path.JoinPath(strconv.Itoa(id)).String() // #nosec G125 -- id is int
 }

@@ -30,7 +30,7 @@ func EditBackofficeCash(id int) string {
 		Path: backofficePath,
 	}
 
-	return path.JoinPath(cashesPath, strconv.Itoa(id), "edit").String()
+	return path.JoinPath(cashesPath, strconv.Itoa(id), "edit").String() // #nosec G125 -- id is int
 }
 
 func BackofficeCash(id int) string {
@@ -38,7 +38,7 @@ func BackofficeCash(id int) string {
 		Path: backofficePath,
 	}
 
-	return path.JoinPath(cashesPath, strconv.Itoa(id)).String()
+	return path.JoinPath(cashesPath, strconv.Itoa(id)).String() // #nosec G125 -- id is int
 }
 
 func DeleteBackofficeCash(id int) string {
@@ -97,7 +97,7 @@ func EditBackofficeCategory(id int) string {
 		Path: backofficePath,
 	}
 
-	return path.JoinPath(categoriesPath, strconv.Itoa(id), "edit").String()
+	return path.JoinPath(categoriesPath, strconv.Itoa(id), "edit").String() // #nosec G125 -- id is int
 }
 
 func UpdateBackofficeCategory(id int) string {
@@ -105,5 +105,5 @@ func UpdateBackofficeCategory(id int) string {
 		Path: backofficePath,
 	}
 
-	return path.JoinPath(categoriesPath, strconv.Itoa(id)).String()
+	return path.JoinPath(categoriesPath, strconv.Itoa(id)).String() // #nosec G125 -- id is int
 }
